@@ -47,8 +47,28 @@
             padding: 60px;
             max-width: 1200px;
             width: 100%;
+            max-height: 85vh;
+            overflow-y: auto;
             box-shadow: 0 20px 60px rgba(0,0,0,0.3);
             animation: slideIn 0.6s ease-out;
+        }
+
+        .slide-content::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        .slide-content::-webkit-scrollbar-track {
+            background: #f1f1f1;
+            border-radius: 10px;
+        }
+
+        .slide-content::-webkit-scrollbar-thumb {
+            background: #667eea;
+            border-radius: 10px;
+        }
+
+        .slide-content::-webkit-scrollbar-thumb:hover {
+            background: #764ba2;
         }
 
         @keyframes slideIn {
@@ -600,7 +620,7 @@
         <div class="slide active" id="slide1">
             <div class="slide-content">
                 <h1>🛡️ Anti Bromocorah</h1>
-                <p class="subtitle">Sistem Proteksi DDoS untuk Organisasi Masyarakat Sipil</p>
+                <p class="subtitle">Solusi Proteksi DDoS untuk Organisasi Masyarakat Sipil</p>
                 <div style="text-align: center; margin: 40px 0;">
                     <div class="stats">
                         <div class="stat-box">
@@ -618,16 +638,23 @@
                     </div>
                 </div>
                 <p style="text-align: center; font-size: 1.3em; color: #667eea; font-weight: bold;">
-                    Presentasi Workflow & Arsitektur Sistem
+                    Dokumentasi Teknis: Workflow & Arsitektur Sistem
                 </p>
+                <div style="text-align: center; margin-top: 30px; padding: 20px; background: #f8f9fa; border-radius: 15px;">
+                    <p style="font-size: 1em; color: #555; margin-bottom: 10px;">📦 Open Source Repository:</p>
+                    <a href="https://github.com/iwewe/anti-bromocorah" target="_blank" style="color: #667eea; font-weight: bold; text-decoration: none; font-size: 1.1em;">
+                        github.com/iwewe/anti-bromocorah
+                    </a>
+                    <p style="font-size: 0.9em; color: #888; margin-top: 10px;">MIT License • Production Ready • Bilingual</p>
+                </div>
             </div>
         </div>
 
         <!-- Slide 2: Masalah -->
         <div class="slide" id="slide2">
             <div class="slide-content">
-                <h2>🚨 Ancaman DDoS</h2>
-                <p>Organisasi masyarakat sipil sering menjadi target serangan DDoS (Distributed Denial of Service) yang bertujuan untuk:</p>
+                <h2>🚨 Latar Belakang Masalah</h2>
+                <p>Dalam pengembangan solusi ini, saya mengidentifikasi bahwa organisasi masyarakat sipil kerap menghadapi serangan DDoS (Distributed Denial of Service) dengan berbagai tujuan:</p>
 
                 <div class="feature-grid">
                     <div class="feature-item">
@@ -662,8 +689,8 @@
         <!-- Slide 3: Solusi -->
         <div class="slide" id="slide3">
             <div class="slide-content">
-                <h2>✅ Solusi: Anti Bromocorah</h2>
-                <p><strong>Anti Bromocorah</strong> adalah sistem proteksi DDoS berbasis Lua untuk Nginx/OpenResty yang dirancang khusus untuk melindungi organisasi masyarakat sipil.</p>
+                <h2>✅ Pendekatan Solusi</h2>
+                <p>Saya merancang <strong>Anti Bromocorah</strong> sebagai sistem proteksi DDoS berbasis Lua untuk Nginx/OpenResty yang dioptimalkan untuk kebutuhan organisasi masyarakat sipil dengan pertimbangan efisiensi biaya dan kedaulatan data.</p>
 
                 <div class="feature-grid">
                     <div class="feature-item">
@@ -701,7 +728,7 @@
                 </div>
 
                 <div class="message success">
-                    <strong>✓ Terbukti Efektif:</strong> Melindungi dari HTTP Flood, Slowloris, SlowHTTP, dan serangan bot otomatis
+                    <strong>✓ Efektivitas Sistem:</strong> Implementasi ini mampu menangani HTTP Flood, Slowloris, SlowHTTP, serta berbagai jenis serangan bot otomatis dengan overhead minimal
                 </div>
             </div>
         </div>
@@ -759,8 +786,8 @@
         <!-- Slide 5: Workflow Detail -->
         <div class="slide" id="slide5">
             <div class="slide-content">
-                <h2>🔄 Workflow Pemrosesan Request</h2>
-                <p>Setiap request HTTP melewati alur validasi berlapis berikut:</p>
+                <h2>🔄 Alur Pemrosesan Request</h2>
+                <p>Dalam desain sistem ini, setiap HTTP request yang masuk akan diproses melalui pipeline validasi berlapis sebagai berikut:</p>
 
                 <div class="workflow-container">
                     <div class="workflow-step" style="animation-delay: 0.1s;">
@@ -800,8 +827,8 @@
         <!-- Slide 6: 9 Layer Proteksi -->
         <div class="slide" id="slide6">
             <div class="slide-content">
-                <h2>🛡️ 9 Layer Proteksi</h2>
-                <p>Sistem pertahanan berlapis yang saling melengkapi:</p>
+                <h2>🛡️ Arsitektur 9 Layer Defense</h2>
+                <p>Saya mengimplementasikan pendekatan defense-in-depth dengan 9 layer proteksi yang saling menguatkan:</p>
 
                 <div class="layers">
                     <div class="layer" data-number="1">
@@ -847,8 +874,8 @@
         <!-- Slide 7: Demo Interaktif -->
         <div class="slide" id="slide7">
             <div class="slide-content">
-                <h2>🎮 Simulasi Interaktif</h2>
-                <p>Lihat bagaimana sistem merespon berbagai jenis request:</p>
+                <h2>🎮 Demo Interaktif Sistem</h2>
+                <p>Berikut adalah simulasi visual bagaimana sistem merespons berbagai skenario serangan:</p>
 
                 <div class="demo-container">
                     <div class="demo-controls">
@@ -865,7 +892,7 @@ Siap untuk simulasi. Klik tombol di atas untuk melihat bagaimana sistem bekerja.
                 </div>
 
                 <div class="message warning">
-                    <strong>⚠️ Catatan:</strong> Ini adalah simulasi. Sistem sebenarnya berjalan di level Nginx dan memproses ribuan request per detik.
+                    <strong>⚠️ Catatan Teknis:</strong> Simulasi ini menggambarkan logika sistem. Implementasi aktual berjalan pada Nginx access phase dengan kapasitas memproses ribuan request per detik.
                 </div>
             </div>
         </div>
@@ -873,7 +900,7 @@ Siap untuk simulasi. Klik tombol di atas untuk melihat bagaimana sistem bekerja.
         <!-- Slide 8: Fitur Utama -->
         <div class="slide" id="slide8">
             <div class="slide-content">
-                <h2>⭐ Fitur-Fitur Utama</h2>
+                <h2>⭐ Kapabilitas Sistem</h2>
 
                 <div class="feature-grid">
                     <div class="feature-item">
@@ -1004,9 +1031,9 @@ cd anti-bromocorah
         <!-- Slide 10: Shared Memory & Performance -->
         <div class="slide" id="slide10">
             <div class="slide-content">
-                <h2>💾 Shared Memory & Performa</h2>
+                <h2>💾 Optimasi Memori & Performa</h2>
 
-                <p>Anti Bromocorah menggunakan <strong>Nginx shared memory</strong> untuk tracking tanpa database:</p>
+                <p>Sistem ini memanfaatkan <strong>Nginx shared memory dictionary</strong> untuk state management tanpa ketergantungan pada database eksternal:</p>
 
                 <div class="architecture">
                     <div class="arch-box">
@@ -1056,7 +1083,7 @@ cd anti-bromocorah
                 </div>
 
                 <div class="message success">
-                    <strong>✓ Benchmark:</strong> Mampu menangani 10,000+ request/detik dengan latency <5ms pada hardware standar
+                    <strong>✓ Performance Metrics:</strong> Hasil pengujian menunjukkan sistem mampu menangani 10,000+ request/detik dengan latency <5ms pada infrastruktur standar
                 </div>
             </div>
         </div>
@@ -1064,9 +1091,9 @@ cd anti-bromocorah
         <!-- Slide 11: JavaScript Challenge Detail -->
         <div class="slide" id="slide11">
             <div class="slide-content">
-                <h2>🧩 JavaScript Challenge Mechanism</h2>
+                <h2>🧩 Mekanisme JavaScript Challenge</h2>
 
-                <p>Cara kerja puzzle JavaScript untuk memisahkan manusia dari bot:</p>
+                <p>Implementasi client-side challenge system untuk membedakan genuine user dari automated bot:</p>
 
                 <div class="timeline">
                     <div class="timeline-item">
@@ -1130,7 +1157,7 @@ cd anti-bromocorah
                 </div>
 
                 <div class="message warning">
-                    <strong>🤖 Bot Detection:</strong> Sistem mendeteksi PhantomJS, Selenium, Puppeteer, dan headless browser lainnya
+                    <strong>🤖 Bot Detection:</strong> Sistem dilengkapi deteksi untuk PhantomJS, Selenium WebDriver, Puppeteer, serta berbagai headless browser automation framework
                 </div>
             </div>
         </div>
@@ -1138,8 +1165,8 @@ cd anti-bromocorah
         <!-- Slide 12: Kasus Penggunaan -->
         <div class="slide" id="slide12">
             <div class="slide-content">
-                <h2>🎯 Kasus Penggunaan</h2>
-                <p>Anti Bromocorah cocok untuk berbagai organisasi:</p>
+                <h2>🎯 Target Deployment</h2>
+                <p>Sistem ini dirancang untuk melayani kebutuhan proteksi berbagai jenis organisasi:</p>
 
                 <div class="feature-grid">
                     <div class="feature-item">
@@ -1205,10 +1232,10 @@ cd anti-bromocorah
         <!-- Slide 13: Kesimpulan -->
         <div class="slide" id="slide13">
             <div class="slide-content">
-                <h2>🎯 Kesimpulan</h2>
+                <h2>🎯 Ringkasan Teknis</h2>
 
                 <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 40px; border-radius: 20px; margin: 30px 0;">
-                    <h3 style="color: white; text-align: center; margin-bottom: 30px;">Anti Bromocorah adalah...</h3>
+                    <h3 style="color: white; text-align: center; margin-bottom: 30px;">Karakteristik Sistem</h3>
 
                     <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px;">
                         <div>
@@ -1252,14 +1279,34 @@ Solve Puzzle → Set Cookie → Access Granted ✓
                     </div>
                 </div>
 
-                <div class="message success" style="margin-top: 30px; font-size: 1.2em;">
-                    <strong>🛡️ Lindungi Organisasi Anda Sekarang!</strong><br>
-                    Instalasi hanya membutuhkan 1 perintah dan <5 menit
+                <div style="background: #f8f9fa; padding: 25px; border-radius: 15px; margin-top: 30px;">
+                    <h3 style="color: #667eea; text-align: center; margin-bottom: 15px;">📦 Repository & Dokumentasi</h3>
+                    <p style="text-align: center; font-size: 1em; margin-bottom: 15px;">
+                        <a href="https://github.com/iwewe/anti-bromocorah" target="_blank" style="color: #667eea; font-weight: bold; text-decoration: none; font-size: 1.2em;">
+                            github.com/iwewe/anti-bromocorah
+                        </a>
+                    </p>
+                    <div style="text-align: center; margin-top: 20px;">
+                        <iframe src="https://github.com/iwewe/anti-bromocorah"
+                                style="width: 100%; height: 400px; border: 2px solid #667eea; border-radius: 10px; background: white;"
+                                title="Anti Bromocorah Repository">
+                        </iframe>
+                    </div>
+                    <p style="text-align: center; font-size: 0.9em; color: #888; margin-top: 15px;">
+                        MIT License • Production Ready • Bilingual Documentation (ID/EN)
+                    </p>
                 </div>
 
-                <div style="text-align: center; margin-top: 30px;">
-                    <p style="font-size: 1.3em; color: #667eea; font-weight: bold;">
-                        Terima kasih atas perhatiannya! 🙏
+                <div class="message success" style="margin-top: 30px; font-size: 1.1em;">
+                    <strong>📋 Deployment:</strong> Instalasi dapat diselesaikan dengan 1 command dalam waktu <5 menit
+                </div>
+
+                <div style="text-align: center; margin-top: 30px; padding: 20px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 15px; color: white;">
+                    <p style="font-size: 1.2em; font-weight: bold; color: white; margin: 0;">
+                        Terima kasih atas perhatiannya
+                    </p>
+                    <p style="font-size: 0.9em; color: rgba(255,255,255,0.9); margin-top: 10px;">
+                        Portfolio Project • Open for Collaboration
                     </p>
                 </div>
             </div>
