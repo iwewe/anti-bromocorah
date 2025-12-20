@@ -1003,10 +1003,10 @@ Siap untuk simulasi. Klik tombol di atas untuk melihat bagaimana sistem bekerja.
 <span class="comment"># Clone repository</span>
 git clone https://github.com/iwewe/anti-bromocorah.git
 cd anti-bromocorah
-
+<br>
 <span class="comment"># Instalasi global (melindungi semua request)</span>
 <span class="keyword">sudo</span> ./install_bilingual.sh --scope global
-
+<br>
 <span class="comment"># Instalasi dengan OpenResty (jika belum terinstall)</span>
 <span class="keyword">sudo</span> ./install_bilingual.sh --install-openresty --scope global
                 </div>
@@ -1025,12 +1025,12 @@ cd anti-bromocorah
 <span class="keyword">sudo</span> ./install_bilingual.sh \
   --scope global \
   --shared-dict-size 128m
-
+<br>
 <span class="comment"># Target server block tertentu</span>
 <span class="keyword">sudo</span> ./install_bilingual.sh \
   --scope global \
-  --server-name example.org
-
+  --server-name iwewe.org
+<br>
 <span class="comment"># Dry run (preview tanpa apply)</span>
 <span class="keyword">sudo</span> ./install_bilingual.sh \
   --scope global \
@@ -1041,7 +1041,7 @@ cd anti-bromocorah
                 <div class="code-block">
 <span class="comment"># Hapus injeksi & restore backup</span>
 <span class="keyword">sudo</span> ./uninstall_bilingual.sh
-
+<br>
 <span class="comment"># Hapus semua file (purge)</span>
 <span class="keyword">sudo</span> ./uninstall_bilingual.sh --purge
                 </div>
